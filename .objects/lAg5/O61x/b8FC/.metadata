@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Fisiere - File Explorer(1)",
+  "Type": "Screen",
+  "Id": "b8FCLQAHt02EwGLQh5Tn-Q",
+  "Reference": "gpuuXBSvPUG-iJBjVq2pUw/b8FCLQAHt02EwGLQh5Tn-Q",
+  "ParentRef": "gpuuXBSvPUG-iJBjVq2pUw/O61xY_Hj_0CMEMBim-s_ig",
+  "Created": "2025-10-26T16:13:22.8435652Z",
+  "Updated": "2025-10-26T16:13:22.8435652Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

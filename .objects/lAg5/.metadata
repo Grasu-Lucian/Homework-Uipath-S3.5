@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Fisiere - File Explorer",
+  "Type": "App",
+  "Id": "lAg5wQOMFE6DZpIv0Wrefg",
+  "Reference": "gpuuXBSvPUG-iJBjVq2pUw/lAg5wQOMFE6DZpIv0Wrefg",
+  "Created": "2025-10-26T15:05:59.0200211Z",
+  "Updated": "2025-10-26T15:05:59.0200211Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

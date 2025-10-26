@@ -1,0 +1,1 @@
+Automation is powerful when selectors are reliable. Debugging selectors helps ensure flexibility and reusability. This text also has double spaces between words. 

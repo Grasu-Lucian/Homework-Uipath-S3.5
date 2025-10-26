@@ -1,0 +1,1 @@
+This is the first file. It contains random text with double spaces. Your task is to replace all the double spaces with single ones. UiPath should handle this automatically. 
