@@ -1,0 +1,6 @@
+{
+  "Name": "S.3.5",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
